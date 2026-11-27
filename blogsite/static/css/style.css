@@ -114,6 +114,65 @@ footer {
     border: 3px solid #e4ddd0;
 }
 
+
+/* Форма книги отзывов */
+
+.review-form {
+    margin: 25px 0 35px;
+}
+
+.review-form p {
+    margin-bottom: 18px;
+}
+
+.review-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #254638;
+}
+
+.review-form input,
+.review-form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 15px;
+    border: 1px solid #d9d5ca;
+    border-radius: 12px;
+    background-color: #fffdf8;
+    color: #303c35;
+    font: inherit;
+}
+
+.review-form input:focus,
+.review-form textarea:focus {
+    outline: none;
+    border-color: #c96e4b;
+    box-shadow: 0 0 0 3px #f5dfd5;
+}
+
+.review-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.review-form button {
+    background-color: #c96e4b;
+    color: white;
+    border: none;
+    padding: 13px 26px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.review-form button:hover {
+    background-color: #a95031;
+}
+
 /* Для небольших экранов */
 @media (max-width: 600px) {
     .site-header {

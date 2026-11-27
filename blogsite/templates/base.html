@@ -6,7 +6,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Мой блог{% endblock %}</title>
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}?v=2">
+
 </head>
 <body>
 
@@ -20,11 +22,14 @@
     <div class="layout">
 
 
+
         <nav class="menu">
             <a href="{% url 'home' %}">Главная</a>
             <a href="{% url 'about' %}">О блоге</a>
             <a href="{% url 'post' %}">Пост</a>
+            <a href="{% url 'reviews' %}">Книга отзывов</a>
         </nav>
+
 
 
         <main class="content">
