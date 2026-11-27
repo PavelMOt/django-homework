@@ -15,3 +15,5 @@ db.sqlite3
 
 # Файлы с секретными настройками
 .env
+# Журнал диагностики GitHub
+gcm-diagnose.log
